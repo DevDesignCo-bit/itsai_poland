@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e20">
+  <title>Kontakt | ITSAI</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="home.html" aria-label="Strona główna ITSAI"><img class="logo" src="assets/logo.png" width="37" height="34" alt="ITSAI"></a>
+  <details class="menu"><summary aria-label="Menu"><span class="menu-icon" aria-hidden="true"></span></summary>
+    <nav aria-label="Nawigacja ITSAI"><a href="home.html">Strona główna ITSAI</a><a href="index.html">Zamów dostęp</a><a href="contact.html">Kontakt</a><a href="terms.html">Zasady i warunki</a><a href="legal.html">Informacje prawne</a><a href="publisher.html">Wydawca</a><a href="privacy.html">Polityka prywatności</a></nav>
+  </details>
+</header><main class="page">
+  <div class="page-title"><a class="back" href="index.html" aria-label="Wróć do strony zamówienia">‹</a><h1>Skontaktuj się z nami</h1></div>
+  <p class="contact-intro">Jesteśmy tu dla Ciebie! Jak możemy pomóc?</p>
+  <form class="contact-form" action="mailto:support@itsai-online.com" method="post" enctype="text/plain">
+    <label for="email">Adres e-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Example@gmail.com" required>
+    <label for="issue">Wybierz problem</label><select id="issue" name="issue" required><option value="" disabled selected>Wybierz problem</option><option>Zakup lub płatność</option><option>Dostęp do ITSAI</option><option>Tworzenie i edycja dokumentów</option><option>Reklamacja</option><option>Inne pytanie</option></select>
+    <label for="message">Opisz swój problem</label><textarea id="message" name="message" maxlength="1600" required></textarea>
+    <p class="contact-note" id="contact-note">Przycisk otworzy wiadomość w Twojej aplikacji pocztowej. Możesz dołączyć pliki przed jej wysłaniem.</p>
+    <button class="cta" type="submit" aria-describedby="contact-note">OTWÓRZ WIADOMOŚĆ E-MAIL</button>
+  </form>
+  <div class="contact-methods"><a href="mailto:support@itsai-online.com">support@itsai-online.com</a><a href="tel:+33662576897">+33 6 62 57 68 97</a></div>
+</main><footer class="footer page-footer"><nav aria-label="Informacje o usłudze"><a href="contact.html">Kontakt</a><a href="terms.html">Zasady i warunki</a><a href="legal.html">Informacje prawne</a><a href="publisher.html">Wydawca</a></nav>
+  <p class="copyright">© ITSAI. Wszelkie prawa zastrzeżone.</p>
+</footer>
+</body>
+</html>
